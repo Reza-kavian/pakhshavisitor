@@ -1,65 +1,69 @@
-import Image from "next/image";
-
+"use client";
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <main className="main-container">
+      <h2 style={{
+        textAlign: "center",
+        fontSize: "20px",
+        // fontWeight: "700",
+        color: "#0d6efd",
+        marginTop: "20px",
+        marginBottom: "20px", 
+        textShadow: "1px 1px 2px rgba(0,0,0,0.2)"
+      }}>دانلود اپلیکیشن Pakhsha Visitor</h2>
+      <br />
+      <a
+        id="downlowdedLink"
+        href="/com.ultradatagroup.udplusApp.apk"
+        download
+        style={{
+          display: "inline-block",
+          margin: "16px 0",
+          fontSize: "18px",
+          color: "#fff",
+          backgroundColor: "#0d6efd",
+          padding: "10px 20px",
+          borderRadius: "8px",
+          textDecoration: "none",
+          fontWeight: "bold",
+          transition: "background-color 0.3s",
+        }}
+        onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#084298")}
+        onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#0d6efd")}
+      >
+        دانلود فایل APK
+      </a>
+      <br /><br />
+      <p>
+        <span style={{ color: "green" }}>1.</span> لطفا ابتدا گزینه <a href="/com.ultradatagroup.udplusApp.apk" style={{ color: "green" }}> دانلود فایل APK</a> را کلیک کنید تا دانلود اپلیکیشن آغاز شود.
+      </p>
+      <br />
+
+      <p>
+        <span style={{ color: "green" }}>2.</span> سپس گزینه ویزیتور را انتخاب کنید
+      </p>
+      <br />
+
+      <p>
+        <span style={{ color: "green" }}>3.</span> در صفحه وارد کردن کد فعالسازی لطفا از صفحه اسکرین شات بگیرید و در پیام رسان سروش برای آقای کاویان<span style={{ color: "green" }}> واحد IT</span> ارسال نمایید
+      </p>
+      <br />
+
+      <p style={{ lineHeight: "2.4", textAlign: "right" }}>
+        <span style={{ color: "green" }}>4.</span> لطفا در پیام یادشده در سروش حتما اطلاعات زیر را ارسال نمایید:
+        <br />
+        <span style={{ color: "#dc3545" }}>4.1:</span>   نام و نام خانوادگی
+        <br />
+        <span style={{ color: "#dc3545" }}>4.2:</span>  نام مرکز پخش که شامل <span>سارین مهر</span>،<span>آدان</span>پارس حیات<span>سارین مهر غرب</span> می باشد
+        <br />
+        <span style={{ color: "#dc3545" }}>4.3:</span> اگر در مرکز پخش پارس حیات هستید، لطفا حتما از واژه پارس حیات استفاده کنید<span style={{ color: "red", marginRight: "5px" }}>نه آدان</span>
+
+      </p>
+      <br />
+
+      <p>
+        <span style={{ color: "green" }}>5.</span> کد فعالسازی که باید در صفحه یاد شده وارد نمایید به همراه شناسه کاربری و رمز عبور که در صفحه ی بعدی از شما خواسته میشود از طریق همین پیام رسمی در پیام رسان سروش برای شما ارسال میشود
+      </p>
+    </main>
   );
 }
