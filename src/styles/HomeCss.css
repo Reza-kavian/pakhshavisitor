@@ -1,0 +1,201 @@
+/* zare_nk_041101_added_st(SHAB) */
+.vorsab:hover,
+.vorsab:link,
+.vorsab:visited,
+.vorsab:active {
+  color: #322e2e;
+  text-decoration: none;
+}
+
+#SubprogramsCont {
+  padding: 15px 0px;
+  margin: 20px 10px 15px 10px;
+  /* zare_nk_040228_added */
+  /* background-color: green; */
+}
+
+.Subprograms {
+  flex: 1 1 95%;
+  margin-bottom: 30px;
+}
+
+.imgAndTextInSubprograms {
+  flex-flow: row;
+  flex: 1 0 auto;
+  align-items: center;
+  width: auto;
+}
+
+.leftArrowInSubprograms {
+  display: flex;
+}
+
+.roundedPillsCont {
+  margin-left: 10px;
+  margin-bottom: 0px;
+}
+
+.subSysTextCont {
+  width: 0px;
+  flex: 1 1 auto;
+  align-items: start;
+}
+
+.titleStyle {
+  font-family: "IRANSansWeb_Bold(adad_fa)";
+  color: #4b4949;
+  text-align: start;
+}
+
+.valueStyle {
+  font-family: "IRANSansWeb_Medium(adad_fa)";
+  color: #6a6a6a;
+  text-align: start;
+}
+
+@media screen and (min-width: 576px) {
+  #SubprogramsCont {
+    padding: 15px 0px;
+    margin: 20px 10px 15px 10px;
+    /* zare_nk_040228_added */
+    /* background-color: green; */
+  }
+
+  .Subprograms {
+    flex: 1 1 45%;
+    margin-bottom: 30px;
+  }
+
+  .Subprograms:nth-child(odd) .vorsab {
+    margin-left: 30px;
+  }
+
+  .decsInSubprograms {
+    display: flex;
+  }
+
+  .imgAndTextInSubprograms {
+    flex-flow: column;
+    width: 100%;
+  }
+
+  .roundedPillsCont {
+    margin-left: 0px;
+    margin-bottom: 10px;
+  }
+
+  .subSysTextCont {
+    width: 100%;
+    flex: 1 1 auto;
+    align-items: center;
+  }
+
+  .titleStyle {
+    text-align: center;
+  }
+
+  .valueStyle {
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  #SubprogramsCont {
+    padding: 15px 0px;
+    margin: 20px 10px 15px 10px;
+  }
+
+  .Subprograms {
+    flex: 1 1 45%;
+    margin-bottom: 30px;
+  }
+
+  .Subprograms:nth-child(odd) .vorsab {
+    margin-left: 30px;
+  }
+
+  .imgAndTextInSubprograms {
+    flex-flow: row;
+    width: auto;
+  }
+
+  .leftArrowInSubprograms {
+    display: flex;
+  }
+
+  .roundedPillsCont {
+    margin-left: 10px;
+    margin-bottom: 0px;
+  }
+
+  .subSysTextCont {
+    width: 0px;
+    flex: 1 1 auto;
+    align-items: start;
+  }
+
+    .titleStyle {
+    text-align: start;
+  }
+
+  .valueStyle {
+    text-align: start;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  #SubprogramsCont {
+    padding: 15px 0px;
+    margin: 20px 50px 15px 50px;
+  }
+
+  .Subprograms {
+    flex: 1 1 31%;
+    margin-bottom: 30px;
+  }
+
+  .Subprograms:not(:nth-child(3n)) .vorsab {
+    margin-left: 30px;
+  }
+
+  .decsInSubprograms {
+    display: flex;
+  }
+
+  .imgAndTextInSubprograms {
+    flex-flow: row;
+    width: auto;
+  }
+
+  .leftArrowInSubprograms {
+    display: flex;
+  }
+
+  .roundedPillsCont {
+    margin-left: 10px;
+    margin-bottom: 0px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  #SubprogramsCont {
+    padding: 15px 0px;
+    margin: 20px 200px 15px 200px;
+  }
+
+  .imgAndTextInSubprograms {
+    flex-flow: row;
+    width: auto;
+  }
+
+  .leftArrowInSubprograms {
+    display: flex;
+  }
+
+  .roundedPillsCont {
+    margin-left: 10px;
+    margin-bottom: 0px;
+  }
+}
+
+/* zare_nk_041101_added_end(SHAB) */

@@ -13,14 +13,20 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
+
+    ////zare_nk_041104_added_st
+    "baseUrl": ".",                
+    "paths": {
+      //"@/*": ["./*"]
+      "@/*": ["src/*"]             
+    },
+    ////zare_nk_041104_added_end
+
     "plugins": [
       {
         "name": "next"
       }
-    ],
-    "paths": {
-      "@/*": ["./*"]
-    }
+    ],    
   },
   "include": [
     "next-env.d.ts",
