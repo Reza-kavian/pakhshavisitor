@@ -84,7 +84,7 @@ export default function Home() {
             position: "absolute",
             left: '29.5%', top: '17.6%', width: '40.85%', height: '9.2%',
             cursor: "pointer",
-            border: '1px dashed red',
+            // border: '1px dashed red',
             borderRadius: 'clamp(20px, 5vw, 40px)'
           }}
           aria-label="Computer"

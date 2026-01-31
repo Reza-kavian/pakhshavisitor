@@ -24,7 +24,7 @@ export default function LayoutWrapper({ children }: RootLayoutProps) {
             color: "inherit",
             textDecoration: "none",
             fontFamily: "IRANSansWeb_Bold",
-            // fontSize: "32px",  //zare_nk_041104_commented
+            visibility: "hidden",  //zare_nk_041111_added(movaghat hidden kardam ta nami barash entekhab konim!)
           }}
         >
           {" "}
@@ -37,9 +37,9 @@ export default function LayoutWrapper({ children }: RootLayoutProps) {
         <div className="imagCont" style={{ display: 'flex', alignItems: "center" }}>
           <Image alt="مرکز هدایت لینکها" src={activeCode2} style={{ width: '35px' }} />
         </div>  */}
-         <div className="imagCont" style={{ display: 'flex', alignItems: "center" }}>
+        <div className="imagCont" style={{ display: 'flex', alignItems: "center" }}>
           <Image alt="مرکز هدایت لینکها" src={activeCode6} style={{ width: '35px' }} />
-        </div> 
+        </div>
 
         <LogoutButton />
       </div>
