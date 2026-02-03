@@ -18,7 +18,8 @@ interface RootLayoutProps {
   children: React.ReactNode;
 }
 export const metadata = {
-  title: "لینک دونی",
+  // title: 'سارین&zwnj;مهر'
+  title:`سارین مهر`
 };
 
 ////zare_nk_041104_added_end

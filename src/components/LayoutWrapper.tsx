@@ -24,11 +24,11 @@ export default function LayoutWrapper({ children }: RootLayoutProps) {
             color: "inherit",
             textDecoration: "none",
             fontFamily: "IRANSansWeb_Bold",
-            visibility: "hidden",  //zare_nk_041111_added(movaghat hidden kardam ta nami barash entekhab konim!)
+            // visibility: "hidden",  //zare_nk_041111_added(movaghat hidden kardam ta nami barash entekhab konim!)
           }}
         >
           {" "}
-          لینک دونی
+        سارین&zwnj;مهر
         </a>
 
         {/* <div className="imagCont" style={{ display: 'flex', alignItems: "center" }}>
