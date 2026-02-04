@@ -9,7 +9,6 @@ export default function Home() {
       <h2 style={{
         textAlign: "center",
         fontSize: "20px",
-        // fontWeight: "700",
         color: "#0d6efd",
         marginTop: "20px",
         marginBottom: "20px",
